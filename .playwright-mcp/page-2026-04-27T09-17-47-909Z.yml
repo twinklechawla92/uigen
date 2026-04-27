@@ -1,0 +1,79 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e58]: Create a user profile card component with an avatar, name, job title, bio, and a follow button
+            - img [ref=e61]
+          - generic [ref=e64]:
+            - img [ref=e67]
+            - generic [ref=e72]:
+              - generic [ref=e75]: str_replace_editor
+              - separator [ref=e76]
+              - generic [ref=e79]: str_replace_editor
+              - separator [ref=e80]
+              - paragraph [ref=e82]: Done. The profile card component includes an avatar, name, job title, bio, and a toggle follow button with state management.
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]:
+            - img [ref=e23]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [ref=e32]
+          - tab "Code" [active] [selected] [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - generic [ref=e84]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92] [cursor=pointer]:
+              - img [ref=e93]
+              - img [ref=e95]
+              - generic [ref=e97]: components
+            - generic [ref=e100] [cursor=pointer]:
+              - img [ref=e101]
+              - generic [ref=e106]: ProfileCard.jsx
+          - generic [ref=e108] [cursor=pointer]:
+            - img [ref=e109]
+            - generic [ref=e114]: App.jsx
+        - separator [ref=e115]
+        - code [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e123]:
+              - generic [ref=e126]: "1"
+              - generic [ref=e128]: "2"
+              - generic [ref=e129]:
+                - generic [ref=e130] [cursor=pointer]: 
+                - generic [ref=e131]: "3"
+              - generic [ref=e132]:
+                - generic [ref=e133] [cursor=pointer]: 
+                - generic [ref=e134]: "4"
+              - generic [ref=e135]:
+                - generic [ref=e136] [cursor=pointer]: 
+                - generic [ref=e137]: "5"
+              - generic [ref=e141]: "6"
+              - generic [ref=e143]: "7"
+              - generic [ref=e145]: "8"
+              - generic [ref=e147]: "9"
+              - generic [ref=e149]: "10"
+            - generic [ref=e177]:
+              - generic [ref=e179]: import ProfileCard from '@/components/ProfileCard';
+              - generic [ref=e182]: "export default function App() {"
+              - generic [ref=e184]: return (
+              - generic [ref=e186]: <div className="min-h-screen bg-gradient-to-br
+              - generic [ref=e188]: from-slate-100 to-slate-200 flex items-center justify-center
+              - generic [ref=e190]: p-4">
+              - generic [ref=e192]: <ProfileCard />
+              - generic [ref=e194]: </div>
+              - generic [ref=e196]: );
+              - generic [ref=e198]: "}"
+            - textbox "Editor content" [ref=e201]
+  - alert [ref=e48]
+  - generic [ref=e202]:
+    - alert
+    - alert

@@ -1,0 +1,38 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e58]: Create a user profile card component with an avatar, name, job title, bio, and a follow button
+            - img [ref=e61]
+          - generic [ref=e64]:
+            - img [ref=e67]
+            - generic [ref=e72]:
+              - generic [ref=e75]: str_replace_editor
+              - separator [ref=e76]
+              - generic [ref=e79]: str_replace_editor
+              - separator [ref=e80]
+              - paragraph [ref=e82]: Done. The profile card component includes an avatar, name, job title, bio, and a toggle follow button with state management.
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]:
+            - img [ref=e23]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [selected] [ref=e32]
+          - tab "Code" [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - iframe [ref=e83]:
+        - generic [ref=f4e5]:
+          - img "Sarah Anderson" [ref=f4e6]
+          - heading "Sarah Anderson" [level=2] [ref=f4e7]
+          - paragraph [ref=f4e8]: Product Designer
+          - paragraph [ref=f4e9]: Passionate about creating beautiful and intuitive user experiences. Coffee enthusiast and design advocate.
+          - button "Follow" [ref=f4e10] [cursor=pointer]
+  - alert [ref=e48]

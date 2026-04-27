@@ -1,0 +1,108 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e57]: Create a user profile card component with an avatar, name, job title, bio, and a follow button
+            - img [ref=e60]
+          - generic [ref=e76]:
+            - img [ref=e79]
+            - generic [ref=e84]:
+              - generic [ref=e87]: str_replace_editor
+              - separator [ref=e88]
+              - generic [ref=e89]:
+                - paragraph [ref=e90]: "Done! I've created a user profile card component with:"
+                - list [ref=e91]:
+                  - listitem [ref=e92]: Avatar image with rounded styling
+                  - listitem [ref=e93]: Name and job title
+                  - listitem [ref=e94]: Bio text
+                  - listitem [ref=e95]: Follow button with toggle state (changes appearance when clicked)
+                  - listitem [ref=e96]: Responsive design with Tailwind CSS styling
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]:
+            - img [ref=e23]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [ref=e32]
+          - tab "Code" [active] [selected] [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - generic [ref=e98]:
+        - generic [ref=e106] [cursor=pointer]:
+          - img [ref=e107]
+          - generic [ref=e112]: App.jsx
+        - separator [ref=e113]
+        - code [ref=e118]:
+          - generic [ref=e119]:
+            - generic [ref=e121]:
+              - generic [ref=e124]: "1"
+              - generic [ref=e126]: "2"
+              - generic [ref=e127]:
+                - generic [ref=e128] [cursor=pointer]: 
+                - generic [ref=e129]: "3"
+              - generic [ref=e131]: "4"
+              - generic [ref=e133]: "5"
+              - generic [ref=e134]:
+                - generic [ref=e135] [cursor=pointer]: 
+                - generic [ref=e136]: "6"
+              - generic [ref=e137]:
+                - generic [ref=e138] [cursor=pointer]: 
+                - generic [ref=e139]: "7"
+              - generic [ref=e141]:
+                - generic [ref=e142] [cursor=pointer]: 
+                - generic [ref=e143]: "8"
+              - generic [ref=e146]: "9"
+              - generic [ref=e147]:
+                - generic [ref=e148] [cursor=pointer]: 
+                - generic [ref=e149]: "10"
+              - generic [ref=e150]:
+                - generic [ref=e151] [cursor=pointer]: 
+                - generic [ref=e152]: "11"
+              - generic [ref=e154]: "12"
+              - generic [ref=e158]: "13"
+              - generic [ref=e160]: "14"
+              - generic [ref=e163]: "15"
+              - generic [ref=e165]: "16"
+              - generic [ref=e167]: "17"
+              - generic [ref=e169]: "18"
+              - generic [ref=e170]:
+                - generic [ref=e171] [cursor=pointer]: 
+                - generic [ref=e172]: "19"
+              - generic [ref=e175]: "20"
+              - generic [ref=e177]: "21"
+            - generic [ref=e303]:
+              - generic [ref=e305]: "import { useState } from 'react';"
+              - generic [ref=e308]: "export default function App() {"
+              - generic [ref=e310]: const [isFollowing, setIsFollowing] = useState(false);
+              - generic [ref=e313]: return (
+              - generic [ref=e315]: <div className="flex items-center justify-center
+              - generic [ref=e317]: min-h-screen bg-gray-100 p-4">
+              - generic [ref=e319]: <div className="bg-white rounded-lg shadow-lg p-8 w-full
+              - generic [ref=e321]: max-w-sm">
+              - generic [ref=e323]: "{/* Avatar */}"
+              - generic [ref=e325]: <div className="flex justify-center mb-6">
+              - generic [ref=e327]: <img
+              - generic [ref=e329]: src="https://images.unsplash.com/
+              - generic [ref=e331]: photo-1494790108377-be9c29b29330?w=400&h=400&
+              - generic [ref=e333]: fit=crop"
+              - generic [ref=e335]: alt="User avatar"
+              - generic [ref=e337]: className="w-24 h-24 rounded-full object-cover
+              - generic [ref=e339]: border-4 border-blue-500"
+              - generic [ref=e341]: />
+              - generic [ref=e343]: </div>
+              - generic [ref=e346]: "{/* Name */}"
+              - generic [ref=e348]: <h2 className="text-2xl font-bold text-center
+              - generic [ref=e350]: text-gray-800 mb-2">
+              - generic [ref=e352]: Sarah Anderson
+              - generic [ref=e354]: </h2>
+            - textbox "Editor content" [ref=e356]
+  - alert [ref=e47]
+  - generic [ref=e357]:
+    - alert
+    - alert
